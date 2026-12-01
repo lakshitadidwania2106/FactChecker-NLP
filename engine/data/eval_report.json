@@ -1,0 +1,103 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dataset": "Kazemi et al. 2021 claim matching (tipline pairs)",
+  "pairs": 895,
+  "english_pairs": 395,
+  "indian_language_pairs": 500,
+  "positives": 173,
+  "strategies": {
+    "native_only": {
+      "threshold": 0.81,
+      "tune_f1": 0.622,
+      "heldout_precision": 0.37,
+      "heldout_recall": 0.762,
+      "heldout_f1": 0.498
+    },
+    "english_only": {
+      "threshold": 0.665,
+      "tune_f1": 0.873,
+      "heldout_precision": 0.835,
+      "heldout_recall": 0.845,
+      "heldout_f1": 0.84
+    },
+    "max": {
+      "threshold": 0.81,
+      "tune_f1": 0.628,
+      "heldout_precision": 0.384,
+      "heldout_recall": 0.81,
+      "heldout_f1": 0.521
+    },
+    "blend_w0.1": {
+      "threshold": 0.815,
+      "tune_f1": 0.683,
+      "heldout_precision": 0.451,
+      "heldout_recall": 0.774,
+      "heldout_f1": 0.57
+    },
+    "blend_w0.2": {
+      "threshold": 0.81,
+      "tune_f1": 0.76,
+      "heldout_precision": 0.591,
+      "heldout_recall": 0.774,
+      "heldout_f1": 0.67
+    },
+    "blend_w0.3": {
+      "threshold": 0.815,
+      "tune_f1": 0.798,
+      "heldout_precision": 0.808,
+      "heldout_recall": 0.75,
+      "heldout_f1": 0.778
+    },
+    "blend_w0.4": {
+      "threshold": 0.82,
+      "tune_f1": 0.831,
+      "heldout_precision": 0.919,
+      "heldout_recall": 0.679,
+      "heldout_f1": 0.781
+    },
+    "blend_w0.5": {
+      "threshold": 0.79,
+      "tune_f1": 0.849,
+      "heldout_precision": 0.91,
+      "heldout_recall": 0.726,
+      "heldout_f1": 0.808
+    },
+    "blend_w0.6": {
+      "threshold": 0.775,
+      "tune_f1": 0.859,
+      "heldout_precision": 0.913,
+      "heldout_recall": 0.75,
+      "heldout_f1": 0.824
+    },
+    "blend_w0.7": {
+      "threshold": 0.765,
+      "tune_f1": 0.865,
+      "heldout_precision": 0.901,
+      "heldout_recall": 0.762,
+      "heldout_f1": 0.826
+    },
+    "blend_w0.8": {
+      "threshold": 0.71,
+      "tune_f1": 0.865,
+      "heldout_precision": 0.873,
+      "heldout_recall": 0.821,
+      "heldout_f1": 0.847
+    },
+    "blend_w0.9": {
+      "threshold": 0.675,
+      "tune_f1": 0.868,
+      "heldout_precision": 0.835,
+      "heldout_recall": 0.845,
+      "heldout_f1": 0.84
+    }
+  },
+  "chosen": "blend_w0.8",
+  "fusion": {
+    "type": "blend",
+    "w_english": 0.8
+  },
+  "possible": 0.71,
+  "strong": 0.75,
+  "strong_heldout_precision": 0.904,
+  "strong_heldout_recall": 0.786
+}

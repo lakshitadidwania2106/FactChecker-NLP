@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "SachCheck",
+  "short_name": "SachCheck",
+  "version": "0.1.0",
+  "description": "Select text or a part of any web page and check it against trusted sources. English, Hindi, Marathi, Tamil, Telugu and Kannada.",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": {
+    "default_title": "SachCheck: check text or part of this page",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png" }
+  },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["contextMenus", "storage", "activeTab", "scripting", "offscreen"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    { "matches": ["http://*/*", "https://*/*", "file:///*"], "js": ["strings.js", "content.js"], "run_at": "document_idle" }
+  ],
+  "commands": {
+    "check-selection": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Check the selected text (or start selecting text)"
+    },
+    "select-area": {
+      "suggested_key": { "default": "Alt+Shift+A" },
+      "description": "Select part of the page as an image and check it"
+    }
+  }
+}
