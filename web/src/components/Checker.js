@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import { ArrowRight, Clapperboard, Globe2, ImageIcon, Languages, Mic, Type, Volume2, WifiOff } from "lucide-react";
 import { usePrefs } from "@/lib/prefs";
-import { getJSON } from "@/lib/sse";
+import { engineBase, getJSON, setEngine } from "@/lib/sse";
 import { startRun } from "@/lib/run";
 import { useT } from "@/lib/i18n";
 import Hero from "./Hero";
@@ -69,11 +69,7 @@ export default function Checker() {
   return (
     <>
       <section className="relative mx-auto max-w-6xl px-4 pt-10 sm:pt-16">
-        {health === false && (
-          <p className="glass mx-auto mb-6 flex w-fit items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-[var(--v-false)]">
-            <WifiOff size={15} /> {t("The checking engine isn’t running. Start it on port 8010.")}
-          </p>
-        )}
+        {health === false && <EngineOffline />}
         <Hero />
         <Orb state={recording ? "listening" : "idle"} color="#ff7a2e" level={levelRef} className="mx-auto -mb-12 -mt-6 h-[300px] w-[300px] sm:-mb-16 sm:h-[400px] sm:w-[400px]" />
         <div className="relative mx-auto max-w-3xl">
@@ -121,5 +117,46 @@ function HowTeaser() {
         {t("How checking works, and its limits")} <ArrowRight size={15} />
       </Link>
     </section>
+  );
+}
+
+/** The engine can't be reached. Locally that means it isn't running; on a deployed site (Netlify, Vercel)
+ *  it needs the engine's public address, e.g. an ngrok tunnel, which can be pasted here. */
+function EngineOffline() {
+  const t = useT();
+  const [url, setUrl] = useState("");
+  const local = typeof window !== "undefined" && /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname);
+  const current = typeof window !== "undefined" ? engineBase() : "";
+  function connect(e) {
+    e.preventDefault();
+    if (!/^https?:\/\/\S+$/.test(url.trim())) return;
+    setEngine(url);
+    window.location.reload();
+  }
+  return (
+    <div className="glass mx-auto mb-6 w-full max-w-xl rounded-3xl px-5 py-4 text-sm">
+      <p className="flex items-center gap-2 font-semibold text-[var(--v-false)]">
+        <WifiOff size={15} /> {local ? t("The checking engine isn’t running. Start it on port 8010.") : t("The checking engine isn’t reachable.")}
+      </p>
+      {!local && (
+        <form onSubmit={connect} className="mt-3 flex flex-col gap-2 sm:flex-row">
+          <input
+            value={url}
+            onChange={(e) => setUrl(e.target.value)}
+            type="url"
+            required
+            placeholder="https://your-engine.ngrok-free.app"
+            aria-label={t("Engine address")}
+            className="h-10 flex-1 rounded-full border border-line bg-[var(--glass-strong)] px-4 font-mono text-[0.8rem] text-ink outline-none focus:border-accent"
+          />
+          <button className="btn-accent h-10 rounded-full px-5 font-semibold">{t("Connect")}</button>
+        </form>
+      )}
+      {!local && current.startsWith("http") && (
+        <p className="mt-2 text-xs text-ink-3">
+          {t("Trying")}: <span className="font-mono">{current}</span>
+        </p>
+      )}
+    </div>
   );
 }

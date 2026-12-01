@@ -62,7 +62,7 @@ same `build_ui_strings.py` (it writes `extension/strings.js`).
 
 ## Deploy the website (Vercel)
 `scripts/make_vercel_folder.sh [ENGINE_URL]` writes `deploy/sachcheck-website/`. Drag that folder onto
-https://vercel.com/drop (signed in) and Vercel builds it. The engine must be reachable from the internet (e.g. `ngrok http 8010`);
+https://vercel.com/drop (signed in) and Vercel builds it (Netlify works the same way). The engine must be reachable from the internet (e.g. `ngrok http 8010`);
 pass its address to the script, or open the deployed site once with `?engine=https://…`. The engine accepts
 `*.vercel.app` origins; add a custom domain to `ALLOWED_ORIGINS` in `.env`.
 

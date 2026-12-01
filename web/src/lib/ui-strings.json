@@ -190,7 +190,11 @@
   "The SachCheck engine isn't reachable. Start it on this computer and try again.": "SachCheck इंजन पहुंच योग्य नहीं है। इसे इस कंप्यूटर पर प्रारंभ करें और पुनः प्रयास करें।",
   "Addresses": "पतों",
   "Engine": "इंजन",
-  "Website": "वेबसाइट"
+  "Website": "वेबसाइट",
+  "Connect": "जोड़ना",
+  "Engine address": "इंजन का पता",
+  "The checking engine isn’t reachable.": "चेकिंग इंजन पहुंच योग्य नहीं है.",
+  "Trying": "कोशिश कर रहा हूँ"
  },
  "mr": {
   "A verdict is given only when the sources clearly agree and are actually about your claim. If they don’t, we say we couldn’t confirm it.": "जेव्हा स्रोत स्पष्टपणे सहमत असतात आणि प्रत्यक्षात तुमच्या दाव्याबद्दल असतात तेव्हाच निर्णय दिला जातो. जर त्यांनी तसे केले नाही तर आम्ही म्हणतो की आम्ही याची पुष्टी करू शकत नाही.",
@@ -383,7 +387,11 @@
   "We couldn't load that image. Try “Select part of the page” instead.": "आम्ही ती प्रतिमा लोड करू शकलो नाही. त्याऐवजी \"पृष्ठाचा भाग निवडा\" वापरून पहा.",
   "Addresses": "पत्ते",
   "Engine": "इंजिन",
-  "Website": "वेबसाइट"
+  "Website": "वेबसाइट",
+  "Connect": "कनेक्ट करा",
+  "Engine address": "इंजिन पत्ता",
+  "The checking engine isn’t reachable.": "तपासणी इंजिन पोहोचू शकत नाही.",
+  "Trying": "प्रयत्न करत आहे"
  },
  "ta": {
   "A verdict is given only when the sources clearly agree and are actually about your claim. If they don’t, we say we couldn’t confirm it.": "ஆதாரங்கள் தெளிவாக ஒப்புக்கொண்டு உண்மையில் உங்கள் உரிமைகோரலைப் பற்றியதாக இருந்தால் மட்டுமே தீர்ப்பு வழங்கப்படும். அவர்கள் அவ்வாறு செய்யவில்லை என்றால், நாங்கள் அதை உறுதிப்படுத்த முடியாது என்று கூறுகிறோம்.",
@@ -576,7 +584,11 @@
   "We couldn't load that image. Try “Select part of the page” instead.": "அந்தப் படத்தை எங்களால் ஏற்ற முடியவில்லை. அதற்கு பதிலாக \"பக்கத்தின் ஒரு பகுதியை தேர்ந்தெடு\" என்பதை முயற்சிக்கவும்.",
   "Addresses": "முகவரிகள்",
   "Engine": "இயந்திரம்",
-  "Website": "இணையதளம்"
+  "Website": "இணையதளம்",
+  "Connect": "இணைக்கவும்",
+  "Engine address": "எஞ்சின் முகவரி",
+  "The checking engine isn’t reachable.": "சரிபார்ப்பு இயந்திரத்தை அணுக முடியவில்லை.",
+  "Trying": "முயற்சி செய்கிறேன்"
  },
  "te": {
   "A verdict is given only when the sources clearly agree and are actually about your claim. If they don’t, we say we couldn’t confirm it.": "మూలాధారాలు స్పష్టంగా అంగీకరించినప్పుడు మరియు వాస్తవానికి మీ దావా గురించి ఉన్నప్పుడు మాత్రమే తీర్పు ఇవ్వబడుతుంది. వారు చేయకపోతే, మేము దానిని నిర్ధారించలేము అని చెప్పాము.",
@@ -769,7 +781,11 @@
   "We couldn't load that image. Try “Select part of the page” instead.": "మేము ఆ చిత్రాన్ని లోడ్ చేయలేకపోయాము. బదులుగా \"పేజీలో కొంత భాగాన్ని ఎంచుకోండి\" ప్రయత్నించండి.",
   "Addresses": "చిరునామాలు",
   "Engine": "ఇంజిన్",
-  "Website": "వెబ్సైట్"
+  "Website": "వెబ్సైట్",
+  "Connect": "కనెక్ట్ చేయండి",
+  "Engine address": "ఇంజిన్ చిరునామా",
+  "The checking engine isn’t reachable.": "తనిఖీ ఇంజిన్ అందుబాటులో లేదు.",
+  "Trying": "ప్రయత్నిస్తున్నారు"
  },
  "kn": {
   "A verdict is given only when the sources clearly agree and are actually about your claim. If they don’t, we say we couldn’t confirm it.": "ಮೂಲಗಳು ಸ್ಪಷ್ಟವಾಗಿ ಸಮ್ಮತಿಸಿದಾಗ ಮತ್ತು ನಿಜವಾಗಿ ನಿಮ್ಮ ಕ್ಲೈಮ್ ಬಗ್ಗೆ ಇದ್ದಾಗ ಮಾತ್ರ ತೀರ್ಪು ನೀಡಲಾಗುತ್ತದೆ. ಅವರು ಮಾಡದಿದ್ದರೆ, ನಾವು ಅದನ್ನು ಖಚಿತಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂದು ನಾವು ಹೇಳುತ್ತೇವೆ.",
@@ -962,6 +978,10 @@
   "We couldn't load that image. Try “Select part of the page” instead.": "ನಮಗೆ ಆ ಚಿತ್ರವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಬದಲಿಗೆ \"ಪುಟದ ಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ\" ಪ್ರಯತ್ನಿಸಿ.",
   "Addresses": "ವಿಳಾಸಗಳು",
   "Engine": "ಇಂಜಿನ್",
-  "Website": "ವೆಬ್‌ಸೈಟ್"
+  "Website": "ವೆಬ್‌ಸೈಟ್",
+  "Connect": "ಸಂಪರ್ಕಿಸಿ",
+  "Engine address": "ಎಂಜಿನ್ ವಿಳಾಸ",
+  "The checking engine isn’t reachable.": "ತಪಾಸಣೆ ಎಂಜಿನ್ ಅನ್ನು ತಲುಪಲಾಗುವುದಿಲ್ಲ.",
+  "Trying": "ಪ್ರಯತ್ನಿಸುತ್ತಿದೆ"
  }
 }

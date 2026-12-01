@@ -17,6 +17,13 @@ export function engineBase() {
   }
 }
 
+/** Remember an engine address typed on the site ("" forgets it). */
+export function setEngine(url) {
+  const u = (url || "").trim().replace(/\/$/, "");
+  if (u) localStorage.setItem("sc_engine", u);
+  else localStorage.removeItem("sc_engine");
+}
+
 /** fetch() to the engine. The extra header skips ngrok's browser warning page when the engine is tunnelled. */
 export function engineFetch(path, init = {}) {
   const base = engineBase();

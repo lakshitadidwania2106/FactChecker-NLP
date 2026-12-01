@@ -47,7 +47,7 @@ FACTCHECK_DOMAINS = [
     "youturn.in", "factcrescendo.com", "digiteye.in", "newsmobile.in", "pib.gov.in", "aajtak.in",
 ]
 
-# Who may call the engine from a browser: local site, the Chrome extension, Vercel deployments,
+# Who may call the engine from a browser: local site, the Chrome extension, Vercel/Netlify deployments,
 # plus anything in ALLOWED_ORIGINS (comma-separated, e.g. a custom domain).
 _extra = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()]
-CORS_ORIGIN_REGEX = r"chrome-extension://.*|https://[\w.-]+\.vercel\.app" + "".join("|" + re.escape(o) for o in _extra)
+CORS_ORIGIN_REGEX = r"chrome-extension://.*|https://[\w.-]+\.(?:vercel\.app|netlify\.app)" + "".join("|" + re.escape(o) for o in _extra)
